@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bounce Animation</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            /* background-color: magenta; */
+            text-align: center;
+            animation: animx 5s linear infinite;
+        }
+
+
+        .cn {
+            /* background: url(https://i.pinimg.com/originals/d0/ea/77/d0ea77d0c49b05f031b005b3a5eed481.jpg); */
+            background-size: cover;
+            position: relative;
+            width: 100vw;
+            height: 90vh;
+            /* background-color: rgb(203, 26, 70); */
+            box-sizing: border-box;
+            /* display: flex;
+            flex-direction: column-reverse; */
+
+        }
+
+        .bll {
+            width: 20rem;
+            height: 20rem;
+            border-radius: 50%;
+            /* background-color: crimson; */
+            position: absolute;
+            background: url(https://play-lh.googleusercontent.com/5PeZk4yigoaE0N3BTG6PJXgiSrsI9WGel3TkyHG8kZzv9C19QzlrXrG41aGHflG1gkK9);
+            background-size: cover;
+            bottom: 0;
+            left: 0;
+            animation: animx 5s linear infinite, animy 1s ease-out infinite alternate;
+        }
+
+        @keyframes animx {
+            from {
+                bottom: 0%;
+            }
+
+            to {
+                left: 70%;
+            }
+        }
+
+        @keyframes animy {
+            from {
+                bottom: 0%;
+            }
+
+            to {
+                bottom: 55%;
+                ;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Happy New Year To All</h1>
+    <div class="cn">
+        <div class="bll"></div>
+    </div>
+</body>
+
+</html>
